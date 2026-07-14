@@ -81,6 +81,7 @@ members = [
     "mcp-atlas-v1",
     "mmlu-pro-v1",
     "mmmu",
+    "mmmu-v1",
     "mrcr-v2-v1",
     "multiswe-v1",
     "nl2repobench-v1",
@@ -3512,6 +3513,23 @@ requires-dist = [
     { name = "datasets" },
     { name = "pillow", specifier = ">=11.3.0" },
     { name = "verifiers", specifier = ">=0.1.4" },
+]
+
+[[package]]
+name = "mmmu-v1"
+version = "0.1.0"
+source = { editable = "deps/verifiers/environments/mmmu_v1" }
+dependencies = [
+    { name = "datasets" },
+    { name = "pillow" },
+    { name = "verifiers" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "datasets" },
+    { name = "pillow" },
+    { name = "verifiers" },
 ]
 
 [[package]]
@@ -7521,6 +7539,7 @@ examples = [
     { name = "deepwiki-v1", editable = "deps/verifiers/environments/deepwiki_v1" },
     { name = "glossary-v1", editable = "deps/verifiers/environments/glossary_v1" },
     { name = "gsm8k-v1", editable = "deps/verifiers/environments/gsm8k_v1" },
+    { name = "mmmu-v1", editable = "deps/verifiers/environments/mmmu_v1" },
     { name = "reverse-text-v1", editable = "deps/verifiers/environments/reverse_text_v1" },
     { name = "scratchpad-v1", editable = "deps/verifiers/environments/scratchpad_v1" },
     { name = "wiki-search-v1", editable = "deps/verifiers/environments/wiki_search_v1" },
